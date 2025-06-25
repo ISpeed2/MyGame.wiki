@@ -129,6 +129,25 @@
 
 Вообщем надеюсь понравилось то что я успел сделать
 
+## 9. Напоследок мои стадии в разработке игры
+
+Начало: 
+![Без названия](https://github.com/user-attachments/assets/3858c0fa-f182-4979-b8a1-69f7b31ba054)
+
+
+Жёсткий ворк аут: 
+![maxresdefault](https://github.com/user-attachments/assets/efa764dd-ecdb-4c0e-84f9-845bf93d6bca)
+
+
+Когда полностью слетела первая версия:
+![Без названия (1)](https://github.com/user-attachments/assets/9b8a2328-12f9-4a7f-80c4-093a06b2834d)
+
+
+Начал делать заново с нуля и смог больше( смог бы ещё если бы не установленный UnrealBuildTool.exe): 
+![images](https://github.com/user-attachments/assets/746aecc5-b462-43cc-8b5e-02c2fc1bafaa)
+
+
+
 
 
 
